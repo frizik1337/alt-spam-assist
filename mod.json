@@ -1,0 +1,16 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091" },
+    "id": "yourname.alt-spam-assist",
+    "name": "Alt Spam Assist",
+    "version": "v1.2.0",
+    "developer": "yourname",
+    "description": "Спамь как попало, а мод выдаст ровный ритм.",
+    "settings": {
+        "enabled": { "type": "bool", "name": "Включён", "default": false },
+        "cps": { "type": "int", "name": "Кликов в секунду", "default": 15, "min": 1, "max": 60, "control": { "slider": true } },
+        "window-ms": { "type": "int", "name": "Пауза до остановки (мс)", "default": 180, "min": 80, "max": 400, "control": { "slider": true } },
+        "practice-only": { "type": "bool", "name": "Только в практике и редакторе", "default": true },
+        "toggle-key": { "type": "keybind", "name": "Вкл/выкл", "default": "F7", "category": "gameplay" }
+    }
+}
